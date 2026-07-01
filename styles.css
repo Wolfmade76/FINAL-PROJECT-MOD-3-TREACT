@@ -1107,8 +1107,13 @@ a:hover {
         padding: 0 20px;
     }
 
+    .nav{
+        padding:0 10px;
+        display: flex;
+        width: 100%;
+    }
+
     section,
-    .nav,
     footer {
         padding: 0 30px;
     }
@@ -1224,7 +1229,7 @@ a:hover {
 
     footer,
     section {
-        padding: 0 80px;
+        padding: 0 40px;
     }
 
     .row {
@@ -1292,12 +1297,11 @@ a:hover {
         display: none;
     }
 
-
     h3{
         font-size: 12px;
     }
 
-    section,footer,.nav{
+    section,footer,{
         display: flex;
         justify-content: center;
         align-items: center;

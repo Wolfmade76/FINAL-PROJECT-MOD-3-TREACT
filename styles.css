@@ -1229,7 +1229,7 @@ a:hover {
 
     footer,
     section {
-        padding: 0 40px;
+        padding: 0 20px;
     }
 
     .
@@ -1586,6 +1586,7 @@ a:hover {
     .promise__para {
         font-size: 10px;
         margin-top: 8px;
+
     }
 
 

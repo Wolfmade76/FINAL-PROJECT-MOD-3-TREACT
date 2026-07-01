@@ -517,7 +517,7 @@ a:hover {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: calc(100%/2)
+    width: auto;
 }
 
 .promises__main--wrapper {
@@ -814,7 +814,7 @@ a:hover {
 .img__column {
     display: flex;
     position: relative;
-    width:100%;
+    width: 100%;
     /* border: 1px solid black; */
     height: auto;
     flex-wrap: wrap;
@@ -1087,7 +1087,7 @@ a:hover {
 
 @media (max-width: 1000px) {
 
-    .img__column{
+    .img__column {
         display: flex;
         flex-direction: column;
         height: 250px;
@@ -1095,8 +1095,8 @@ a:hover {
         width: 100%;
     }
 
-    .round__btn--container{
-        bottom:0;
+    .round__btn--container {
+        bottom: 0;
         justify-content: center;
         align-items: center;
         display: flex;
@@ -1107,7 +1107,8 @@ a:hover {
         padding: 0 20px;
     }
 
-    section,.nav,
+    section,
+    .nav,
     footer {
         padding: 0 30px;
     }
@@ -1221,8 +1222,9 @@ a:hover {
 
 @media (max-width: 768px) {
 
-    footer,section{
-        padding:0 80px;
+    footer,
+    section {
+        padding: 0 80px;
     }
 
     .row {
@@ -1285,19 +1287,34 @@ a:hover {
 
 @media (max-width: 480px) {
 
-       .links,
+    .links,
     .signup {
         display: none;
     }
 
-    .btn__menu{
-        display:block;
+
+    h3{
+        font-size: 12px;
+    }
+
+    section,footer,.nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .btn__menu {
+        display: block;
     }
 
     .row {
         max-width: 460px;
         height: auto;
         overflow: hidden;
+    }
+
+    promises__logo--case{
+        min-width: 30px;
     }
 
     h1 {
@@ -1331,7 +1348,7 @@ a:hover {
         margin: 0 auto;
     }
 
-    .promises__box,
+    .promises__box,,
     .promises__text,
     .service__description,
     .service,
@@ -1340,6 +1357,10 @@ a:hover {
         max-width: 100%;
     }
 
+    .promises__wrapper,.valuees__description--box{
+    width:100%;
+    margin:0 auto;
+    }
     .promise__para {
         font-size: 10px;
         margin-top: 8px;
